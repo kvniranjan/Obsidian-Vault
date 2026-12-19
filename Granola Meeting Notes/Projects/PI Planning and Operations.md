@@ -17,4 +17,5 @@ PI 19 planning covering runbook automation, database archival/purging strategy, 
 - [[ECS Plus Partner Integration]]
 
 ## Meetings
+- [[2026-12-17 LMS 2027 Roadmap and Brazil Requirements]]
 - [[2026-02-10 Runbook Automation and Archival Strategy for PI 19]]
