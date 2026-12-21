@@ -6,12 +6,14 @@ tags: [kdp/kids-coloring]
 
 # First Coloring Book
 
-**Amazon KDP · Ages 3 to 5 · December 20, 2026**
+**Amazon KDP · Ages 3 to 5 · Updated December 21, 2026**
 
 > [!tip] First book to test · Little Jetsetter
 > One crayon, two flights. A child follows a suitcase through the airport on the way out and helps a lost toy find its way home on the return trip. Every page works without reading.
 >
 > **Decision still open.** Will families choose this over an existing travel activity book and use it on both legs of the trip?
+>
+> **Recommended size for testing.** See [[#Little Jetsetter dimensions]] for the 6 × 8 inch paperback, KDP costs and printable comparison.
 
 ## Where we left off
 
@@ -62,6 +64,37 @@ For the original game and sample orders, see [[Scribble Diner]]. In [Story Doodl
 [Roman Sparkz](https://romansparkz.com/books/a-day-at-the-dentist) sells [a dental coloring book on Amazon](https://www.amazon.com/dp/B0GZGVL64X) for ages 3 to 8. [Sesame Workshop](https://sesameworkshop.org/resources/healthy-teeth-coloring-book/) offers a free printable. On Goodreads, [The Berenstain Bears Visit the Dentist](https://goodreads.com/book/show/817315.The_Berenstain_Bears_Visit_the_Dentist) had over 7,000 ratings and [Woody at the Dentist](https://www.goodreads.com/book/show/209354406-woody-at-the-dentist), a coloring book, had two. Age, reach and brand recognition differ sharply between those titles.
 
 [Several caregivers](https://www.allbookstores.com/The-Berenstain-Bears-Visit-Dentist/9780394848365) worried a tooth removal scene would scare children expecting a simple cleaning. One bought a different book. The [American Dental Association](https://www.mouthhealthy.org/life-stages/babies-and-kids/first-dental-visit-for-baby) recommends visiting by the first birthday. A routine checkup theme could work across more visits for ages 3 to 5.
+
+## Little Jetsetter dimensions
+
+**December 21, 2026 · Recommendation for the first proof.** Use a **6 × 8 inch portrait paperback** (152.4 × 203.2 mm), with artwork on one side of each leaf. The earlier 7 × 10 suggestion favored drawing space. Checking the depth of an open book on a tray changed the recommendation.
+
+[Print the two-sheet size comparison](file:///Users/niranjankalahasti/Projects/Amazon-KDP-Kids-Coloring/output/pdf/Little-Jetsetter-size-test.pdf) on US Letter at 100%. Measure the one-inch bar before cutting. Try the three sizes largest first.
+
+### Fit on a plane
+
+The Points Guy measured economy trays of [16 × 8 on a Delta A330](https://thepointsguy.com/airline/reviews/delta-a330-economy-los-angeles-nyc), [16 × 9 on a Sun Country 737](https://thepointsguy.com/airline/reviews/sun-country-737-msp-ewr) and [17.5 × 9.5 on an American A321](https://thepointsguy.com/airline/reviews/american-airlines-a321-lus-economy-phl-lax/). A [French Bee A350 tray](https://thepointsguy.com/airline/reviews/french-bee-economy-a350-tahiti-san-francisco) was only 7.5 inches deep in the center. These are examples from individual flights. Tray shape, hinges and cup wells reduce usable space.
+
+| Closed, inches | Open, approx. | Drawing area per page | Fit on 16 × 8 tray | US print cost |
+| --- | --- | --- | --- | ---: |
+| 5 × 8 | 10 × 8 | 4 × 7 | Fits, narrower artwork | $2.30 |
+| **6 × 8** | **12 × 8** | **5 × 7** | **Fits, 4 inches total width left** | **$2.30** |
+| 6 × 9 | 12 × 9 | 5 × 8 | 1 inch too deep | $2.30 |
+| 7 × 10 | 14 × 10 | 6 × 9 | 2 inches too deep | $2.84 |
+| 8.5 × 11 | 17 × 11 | 7.5 × 10 | 1 inch too wide, 3 too deep | $2.84 |
+
+Drawing areas assume the same proposed margins below. A 6 × 8 book gives 25% more drawing area than 5 × 8 at the same depth. The extra inch of height in 6 × 9 adds five square inches of drawing area but loses full support on shallower trays. A 6 × 7.5 custom trim is a fallback if overhang is a problem in testing.
+
+**Comparable books.** [Tsarina](https://www.tsarina-publishing.com/home/books/kids-activity-books/airplane-activity-book-for-kids) uses 5 × 8 for ages 3 to 6. [Oso & Me](https://www.osoandme.com/products/coloring-book-activities-and-more) sells a 6 × 8 travel coloring and activity book. [Quarto](https://www.quarto.com/books/9781782407409/on-the-plane-activity-book) uses 8.5 × 10.98. A [grandparent reviewing that book](https://www.shopabunda.com/products/on-the-plane-activity-book-includes-puzzles-mazes-dot-to-dots-and-drawing-activities) praised its paper but found it bulky for the child's backpack. These examples establish a range of sizes, not a sales advantage for one size.
+
+### KDP setup for the proof
+
+- **Assumptions.** Amazon.com paperback, black ink on white paper, 84 interior pages. Allow 40 pictures with a blank reverse each, plus four other pages. [KDP print options](https://kdp.amazon.com/en_US/help/topic/G201834180) allow a custom 6 × 8 trim. The [black-ink price table](https://kdp.amazon.com/en_US/help/topic/G201834340) gives the same fixed US printing cost from 24 through 110 pages at this trim. The $0.54 saving over 7 × 10 is $54 per 100 copies at the same price.
+- **Interior.** Use no bleed with white margins. Submit 6 × 8 inch [individual PDF pages](https://kdp.amazon.com/en_US/help/topic/G201857950), equivalent to 1800 × 2400 pixels at 300 dpi for a full-page raster. Use bold outlines and keep the main picture away from the spine.
+- **Drawing space.** Allow 0.625 inch at the binding, 0.375 at the outer edge and 0.5 at top and bottom. This gives 5 × 7 inches (1500 × 2100 pixels at 300 dpi). These are design choices above [KDP's minimums](https://kdp.amazon.com/en_US/help/topic/GVBQ3CMEQW3W2VL6) of 0.375 inside and 0.25 on the remaining edges at 84 pages without bleed.
+- **Cover.** With the assumed paper and 84 pages, [KDP's cover formula](https://kdp.amazon.com/en_US/help/topic/G201953020) gives a 0.189 inch spine and a full wrap approximately 12.439 × 8.25 inches including bleed. Regenerate the [cover template](https://kdp.amazon.com/cover-calculator) once page count and paper are final.
+
+**Still untested.** The paper guide checks the footprint. A bound proof should show whether a child can hold the spread open, reach the inner lines and turn a page without an adult holding the book. There is no universal tray fit guarantee.
 
 ## Next test before choosing a book
 
