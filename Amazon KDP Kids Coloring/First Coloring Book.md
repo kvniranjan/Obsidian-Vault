@@ -98,6 +98,8 @@ Drawing areas assume the same proposed margins below. A 6 × 8 book gives 25% mo
 
 ## Next test before choosing a book
 
+Duplicate the [[Little Jetsetter test checklist]] for each child aged 3 to 5. Compare independent play on both legs and note which pictures need an adult explanation.
+
 **Current sample, revision 3 · December 21, 2026.** [Preview the flight there](file:///Users/niranjankalahasti/Projects/Amazon-KDP-Kids-Coloring/output/previews/flight-there-v3.png) and [the flight home](file:///Users/niranjankalahasti/Projects/Amazon-KDP-Kids-Coloring/output/previews/flight-home-v3.png). [Print on US Letter](file:///Users/niranjankalahasti/Projects/Amazon-KDP-Kids-Coloring/output/pdf/Little-Jetsetter-Letter-v3.pdf) single-sided at 100%. Check the one-inch bar and cut at the marks. [Wordless 6 × 8 pages](file:///Users/niranjankalahasti/Projects/Amazon-KDP-Kids-Coloring/output/pdf/Little-Jetsetter-6x8-v3.pdf) · [Page 4 artwork and prompts](file:///Users/niranjankalahasti/Projects/Amazon-KDP-Kids-Coloring/output/imagegen/page-4-apple/prompts.md).
 
 The user chose the dotted apple for page 4. It matches Teddy’s snack and leaves room for another drawing. Both PDFs match the [approved apple page](file:///Users/niranjankalahasti/Projects/Amazon-KDP-Kids-Coloring/output/pdf/Little-Jetsetter-Page-4-Apple-Letter.pdf) and keep the other five pages unchanged. [Compare the two lunchboxes](file:///Users/niranjankalahasti/Projects/Amazon-KDP-Kids-Coloring/output/previews/page-4-apple-comparison.png). The open question is whether a three-year-old uses the hint independently. Offer a crayon without explaining the activity and record whether the child traces, colors, draws another snack or asks for help.
