@@ -6,7 +6,7 @@ tags: [kdp/kids-coloring]
 
 # First Coloring Book
 
-**Amazon KDP · Ages 3 to 5 · Updated December 21, 2026**
+**Amazon KDP · Ages 3 to 5 · Updated December 22, 2026**
 
 > [!tip] First book to test · Little Jetsetter
 > One crayon, two flights. A child follows a suitcase through the airport on the way out and helps a lost toy find its way home on the return trip. Every page works without reading.
@@ -97,6 +97,8 @@ Drawing areas assume the same proposed margins below. A 6 × 8 book gives 25% mo
 **Still untested.** The paper guide checks the footprint. A bound proof should show whether a child can hold the spread open, reach the inner lines and turn a page without an adult holding the book. There is no universal tray fit guarantee.
 
 ## Next test before choosing a book
+
+The [[Little Jetsetter KDP listing checklist]] covers the path from the six-page sample to a printed proof and an Amazon.com listing. The proposed 84 pages and $9.99 US price are still open.
 
 Duplicate the [[Little Jetsetter test checklist]] for each child aged 3 to 5. Compare independent play on both legs and note which pictures need an adult explanation.
 
