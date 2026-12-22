@@ -17,5 +17,6 @@ TRL (Transaction Reporting Logic) upgrade for Brazil and Argentina contracts. Lo
 - [[PI Planning and Operations]]
 
 ## Meetings
+- [[2026-12-21 IDD Loans Frequency Codes and Unity Break]]
 - [[2026-02-25 TRL Upgrade Planning for Brazil and Argentina]]
 - [[2026-02-13 Map Gap Document Review for Loan Product Mapping]]

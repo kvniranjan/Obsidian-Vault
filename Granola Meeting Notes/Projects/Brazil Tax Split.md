@@ -17,5 +17,6 @@ Itemized tax entries for incoming transactions from payment processors (Express,
 - [[GL Reclassification]]
 
 ## Meetings
+- [[2026-12-21 CK Split Tax Payment Flow and Effort Estimate]]
 - [[2026-12-17 LMS 2027 Roadmap and Brazil Requirements]]
 - [[2026-11-23 Tax Entries and GL Leg Posting]]
