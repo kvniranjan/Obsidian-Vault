@@ -18,6 +18,7 @@ End-to-end payment processing for Brazil on FlexCube — covering consolidated p
 - [[Amcar Integration]]
 
 ## Meetings
+- [[2026-12-21 CK Split Tax Payment Flow and Effort Estimate]]
 - [[2026-12-17 LMS 2027 Roadmap and Brazil Requirements]]
 - [[2026-11-25 CPX Green Zone Optimization and Flex Job Release]]
 - [[2026-11-25 January Release Planning and Deployment Readiness]]
