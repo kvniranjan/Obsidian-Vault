@@ -13,11 +13,11 @@ tags: [kdp/kids-coloring]
 >
 > **Decision still open.** Will families choose this over an existing travel activity book and use it on both legs of the trip?
 >
-> **Recommended size for testing.** See [[#Little Jetsetter dimensions]] for the 6 × 8 inch paperback, KDP costs and printable comparison.
+> **Chosen size for testing.** The [[#Little Jetsetter dimensions|6 × 8 inch portrait format]] is confirmed. The [[#Next test before choosing a book|six sample pages]] are ready to print.
 
 ## Where we left off
 
-The agreed direction is to solve everyday parenting problems and look for a gap in what parents can buy. Keep the coloring brief of big shapes, heavy outlines and simple scenes. This is a working recommendation. The book, title, price and trim size remain open.
+The agreed direction is to solve everyday parenting problems and look for a gap in what parents can buy. Keep the coloring brief of big shapes, heavy outlines and simple scenes. We chose Little Jetsetter for the 6 × 8 inch sample. The publishing decision, final title and price remain open.
 
 ## Five ideas compared
 
@@ -67,7 +67,7 @@ For the original game and sample orders, see [[Scribble Diner]]. In [Story Doodl
 
 ## Little Jetsetter dimensions
 
-**December 21, 2026 · Recommendation for the first proof.** Use a **6 × 8 inch portrait paperback** (152.4 × 203.2 mm), with artwork on one side of each leaf. The earlier 7 × 10 suggestion favored drawing space. Checking the depth of an open book on a tray changed the recommendation.
+**December 21, 2026 · Confirmed for the first proof.** Use a **6 × 8 inch portrait paperback** (152.4 × 203.2 mm), with artwork on one side of each leaf. The earlier 7 × 10 suggestion favored drawing space. Checking the depth of an open book on a tray changed the recommendation.
 
 [Print the two-sheet size comparison](file:///Users/niranjankalahasti/Projects/Amazon-KDP-Kids-Coloring/output/pdf/Little-Jetsetter-size-test.pdf) on US Letter at 100%. Measure the one-inch bar before cutting. Try the three sizes largest first.
 
@@ -98,13 +98,19 @@ Drawing areas assume the same proposed margins below. A 6 × 8 book gives 25% mo
 
 ## Next test before choosing a book
 
-Make a small bound sample with three scenes each way. Keep broad shapes for coloring. Use pictures to show an optional second challenge.
+**Current sample, revision 2 · December 21, 2026.** [Preview the flight there](file:///Users/niranjankalahasti/Projects/Amazon-KDP-Kids-Coloring/output/previews/flight-there-v2.png) and [the flight home](file:///Users/niranjankalahasti/Projects/Amazon-KDP-Kids-Coloring/output/previews/flight-home-v2.png). [Print on US Letter](file:///Users/niranjankalahasti/Projects/Amazon-KDP-Kids-Coloring/output/pdf/Little-Jetsetter-Letter-v2.pdf) single-sided at 100%. Check the one-inch bar and cut at the marks. [Wordless 6 × 8 pages](file:///Users/niranjankalahasti/Projects/Amazon-KDP-Kids-Coloring/output/pdf/Little-Jetsetter-6x8-v2.pdf) · [Illustrations and prompts](file:///Users/niranjankalahasti/Projects/Amazon-KDP-Kids-Coloring/output/imagegen/little-jetsetter-v2/prompts.md).
+
+The user requested a consistent Teddy, a simpler picnic and a slightly harder luggage game. The page 2 bear is the model throughout. Teddy now looks out of the plane on page 3 and waits at the carousel on page 5. Page 4 leaves an open lunchbox for drawing. On page 5 only the upper-right bag has both the star and heart tag. In the next test, see whether children use both clues without being told which shapes to look for.
+
+**Earlier sample for comparison.** [First print sheets](file:///Users/niranjankalahasti/Projects/Amazon-KDP-Kids-Coloring/output/pdf/Little-Jetsetter-Letter.pdf) · [First 6 × 8 pages](file:///Users/niranjankalahasti/Projects/Amazon-KDP-Kids-Coloring/output/pdf/Little-Jetsetter-6x8.pdf) · [Original illustration prompts](file:///Users/niranjankalahasti/Projects/Amazon-KDP-Kids-Coloring/output/imagegen/little-jetsetter/prompts.md).
+
+The picnic comes before baggage claim to follow the trip home. The star and heart tag connect pages 1 and 5. The PDF dimensions and layouts have been checked digitally. Physical printing and family testing are still pending.
 
 | Outbound | Homebound |
 | --- | --- |
-| Decorate a suitcase and spot its tag | Find the same bag on the carousel |
-| Color the snack cart and match two snacks | Pack a picnic for a toy bear |
-| Turn clouds into animals | Help the bear find its family at arrivals |
+| 1. Decorate Teddy’s suitcase | 4. Draw a snack in Teddy’s lunchbox |
+| 2. Match the apples on the snack cart | 5. Find the same suitcase on the carousel |
+| 3. Spot the rabbit and whale in the clouds | 6. Trace Teddy’s path to a hug at arrivals |
 
 Ask five families flying soon, including children aged 3, 4 and 5, to compare the sample with a familiar travel activity. Let them choose which to use first. Record who needs instructions, whether the book stays open on a tray, when interest drops and whether the return pages get used. Ask what the family actually packed or bought for the flight.
 
