@@ -45,5 +45,5 @@ tags:
 
 ## Action Items
 
-- [ ] Rubert — Share CQ effort estimate (align with Sarath first; expected within 30 minutes or by tomorrow at latest)
+- [x] Rubert — Share CQ effort estimate (align with Sarath first; expected within 30 minutes or by tomorrow at latest)
 - [ ] Operations (owner unassigned) — Confirm transaction codes that map to the IBS and CBS GL split
