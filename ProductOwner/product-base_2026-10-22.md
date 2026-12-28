@@ -38,7 +38,6 @@ This was the strongest new candidate because it is directly usable inside the ex
 | Repo | What it offers | Why it did not win or why it won |
 |---|---|---|
 | [davideme/product-base](https://github.com/davideme/product-base) | Obsidian idea notes, RICE scoring, impact-effort chart, roadmap board | Won because it is directly usable in this vault and has low data lock-in |
-| [Dengk3Li/product-manager-skill](https://github.com/Dengk3Li/product-manager-skill) | Agent skills for product decisions, roadmaps, and requirements traceability | Useful but adds another agent-skill layer; less useful for persistent backlog visibility |
 | [akhil08agrawal/product-management-skills](https://github.com/akhil08agrawal/product-management-skills) | 18 framework-driven skills for discovery, strategy, build, and growth | Broad and readable, but one commit and mainly prompt-oriented |
 | [brandonwise/pm-handbook](https://github.com/brandonwise/pm-handbook) | PM templates, prioritization scripts, AI evaluation workflows, and playbooks | Already covered in the vault; a refresh was not justified over this more Obsidian-specific gap |
 | [saurabh1chawda/product-discovery-toolkit](https://github.com/saurabh1chawda/product-discovery-toolkit) | Discovery frameworks, interview guides, evidence ladders, and validation templates | Already covered and focused upstream on discovery rather than backlog and roadmap operation |

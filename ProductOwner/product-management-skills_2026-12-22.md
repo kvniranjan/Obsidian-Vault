@@ -1,100 +1,95 @@
 ---
-title: product-management-skills
-date: 2026-12-22
+title: product-manager-skill
+date: 2026-12-28
 tags:
   - product-owner
   - product-management
   - github
-source: https://github.com/jpoindexter/product-management-skills
-repo: jpoindexter/product-management-skills
+source: https://github.com/Dengk3Li/product-manager-skill
+repo: Dengk3Li/product-manager-skill
 status: recommended
 ---
 
-# product-management-skills
+# product-manager-skill
 
 ## Verdict
 
-This is genuinely worth a product owner's time if they use Codex or Claude and want repeatable decision workflows instead of generic framework summaries. The `/pm` router covers discovery, strategy, prioritization, roadmaps, PRDs, metrics, experiments, launch, stakeholders, and AI risk, with explicit inputs, outputs, quality gates, and escalation rules. It is still an early, single-contributor project with one star, so treat it as a useful operating kit to pilot, not an established standard.
+Worth a focused trial for a PO working with coding agents, especially when requirements drift between a product decision and implementation. It gives a usable boundary between product ownership and engineering work, with explicit scope, non-goals, acceptance, evidence, and release review. It is not proven software: the repository has zero stars, one fork, no declared open-source license, and no independent evidence that the workflow improves delivery outcomes.
 
 ## Repository
 
-- Repository: [jpoindexter/product-management-skills](https://github.com/jpoindexter/product-management-skills)
-- Primary language: Python
-- License: MIT
-- Stars: 1
-- Forks: 0
-- Open issues: 0
-- Created: 2026-07-22
-- Last pushed: 2026-12-10
-- Main topics: agent-skills, ai-agents, claude-code, codex, experimentation, llm, product-discovery, product-management, product-strategy
-- Releases: [v0.1.0](https://github.com/jpoindexter/product-management-skills/releases/tag/v0.1.0)
-- Contributors shown by GitHub: 1 human contributor
+- Repository: [Dengk3Li/product-manager-skill](https://github.com/Dengk3Li/product-manager-skill)
+- Primary language: Not reported on the accessible GitHub page
+- License: No open-source license declared in the repository
+- Stars: 0
+- Forks: 1
+- Open issues: Not reported on the accessible GitHub page
+- Created date: Not exposed on the accessible GitHub page
+- Last pushed date: Not exposed on the accessible GitHub page
+- Latest visible release: [v0.3.1](https://github.com/Dengk3Li/product-manager-skill/releases/tag/v0.3.1), released 08 Sep
+- Main topics: `agent-skills`, `codex`, `product-management`, `product-requirements`
 
 ## Why This Repo Was Picked
 
-It won because it turns product methods into executable decision procedures rather than collecting disconnected templates. The repository has a `/pm` router, 15 named product skills across discovery, strategy, measurement, planning, launch, and AI products, an installer for both Codex and Claude, and a validation script. It is new to this vault, and its workflow contract is more useful for daily product decisions than the broader but more static template libraries considered.
+Most candidates in this scan were broad PM prompt libraries, lifecycle template collections, or tools that require a full hosted application. This repository is narrower and more useful for daily product work with an agent: it separates Direct, Coordinated, and Controlled planning; keeps required scope distinct from optional scope and non-goals; and provides a requirements traceability checker that can report delivery coverage, blockers, evidence, and human acceptance. It also explicitly refuses to let product clarification silently authorize code changes or task creation.
 
 ## Shortlist Considered
 
 | Repo | What it offers | Why it did not win or why it won |
-| --- | --- | --- |
-| [jpoindexter/product-management-skills](https://github.com/jpoindexter/product-management-skills) | Operational skills and a `/pm` router for product decisions | Won: broad PO coverage, explicit quality gates, Codex support, new to the vault |
-| [Josh-Amp/user-story-checker](https://github.com/Josh-Amp/user-story-checker) | Python and MCP checker for INVEST stories and Gherkin criteria | Useful but narrow: strong refinement tool, weak coverage beyond story quality |
-| [DipakMajhi/product-management-skills](https://github.com/DipakMajhi/product-management-skills) | 83 Claude Code skills covering the PM lifecycle | Already covered and last pushed 2026-03-16; broader but stale for this scan |
-| [Dengk3Li/product-manager-skill](https://github.com/Dengk3Li/product-manager-skill) | Four skills for decisions, roadmaps, grilling, and requirements traceability | Already covered; good traceability focus but smaller scope and no declared license |
-| [Uxcel-Lab/product-skills](https://github.com/Uxcel-Lab/product-skills) | 21 PM skills plus 38 UX skills for AI assistants | Already covered; stronger adoption but last pushed 2026-07-02 and partly UX-focused |
+|---|---|---|
+| [Dengk3Li/product-manager-skill](https://github.com/Dengk3Li/product-manager-skill) | Four agent skills for decisions, grilling, roadmaps, and requirements traceability | Won because it has the clearest product-authority and evidence boundary with a small setup footprint |
+| [quitecommlt/product-manager-skill](https://github.com/quitecommlt/product-manager-skill) | Claude Code skill for PRDs, prioritization, roadmaps, metrics, and stakeholder artifacts | Useful but broad and one-commit; less explicit about requirement-to-delivery traceability |
+| [guhcostan/product-superpowers](https://github.com/guhcostan/product-superpowers) | 18 composable skills spanning discovery, PRDs, stories, prioritization, and launch | Strong coverage, but larger workflow surface, Claude Cowork emphasis, and no product description or topics on GitHub |
+| [dhanesh/manifold](https://github.com/dhanesh/manifold) | CLI workflow and 13 PM templates for opportunity, MVP, launch, experiments, and roadmaps | More process-heavy and better suited to teams adopting its whole document workflow |
+| [tpasson/sw-atlas](https://github.com/tpasson/sw-atlas) | Self-hosted collaborative timeline and roadmap planner with dependencies and change requests | A real planning application, but Docker, Go, Vue, PostgreSQL, and admin setup are too much for this scan's PO workflow target |
 
 ## What It Is
 
-This is a skill library for Codex and Claude, not a backlog application or product-management system of record. Each skill is a Markdown procedure that defines the required inputs, decision steps, output contract, quality gates, failure modes, and escalation rules for a specific product decision. The `/pm` command routes a product question to one primary skill and up to two companion skills, while `install.sh` creates links for Codex and Claude skill and command locations.
-
-The repository includes `commands`, `skills`, `scripts`, an installer, a README, and a validator. It contains procedures and attribution to named product methods, not copied source books or a connected analytics, Jira, Linear, or roadmap database.
+This is an Agent Skills package, not a backlog system or a general PM application. It contains four focused skills: product decisions, product grilling, product roadmaps, and product requirements. It also includes examples, plugin metadata, tests, a JSON requirements-traceability template, and a Python checker for report, align, delivery, and acceptance phases.
 
 ## Why It Is Useful For Product Owners
 
-- Discovery: turn an ambiguous request into a problem, evidence needs, opportunity framing, and customer interview work before committing to a solution.
-- Prioritization: compare initiatives with explicit value, confidence, risk, and opportunity cost instead of treating RICE or WSJF as automatic truth.
-- Requirements: produce a PRD with a problem statement, scope, user stories, success metrics, risks, and open decisions.
-- Roadmapping: convert feature lists into outcome-oriented Now, Next, Later or theme-based plans without inventing dates.
-- Stakeholder alignment: make decision rights, trade-offs, assumptions, and unresolved disagreements visible.
-- Measurement and experimentation: define metrics, guardrails, hypotheses, and result-based launch or iteration decisions.
-- AI product work: assess AI fit, evaluation needs, and AI-specific risk before adding a model to a product.
+- Backlog refinement: turn a vague request into an outcome, required scope, optional scope, non-goals, and observable acceptance before creating work.
+- User stories and acceptance criteria: give requirements durable IDs and link them to evidence instead of treating a polished story as proof of readiness.
+- Prioritization: compare opportunities using evidence, confidence, risk, and opportunity cost rather than silently scoring guesses.
+- Stakeholder alignment: use product grilling to surface the current decision frontier, trade-offs, owners, and unresolved material choices.
+- Roadmap planning: create an evidence-based Now/Next/Later roadmap without inventing dates or treating every request as a commitment.
+- Delivery coordination: split multi-part work into independently valuable packages with explicit dependencies while keeping architecture and task administration outside PO ownership.
+- Release acceptance: audit coverage, blockers, verification, and human acceptance, then leave unverified required outcomes visible.
 
 ## How I Would Actually Use It
 
-1. Run `/pm Which onboarding problem should we investigate first?` with customer evidence and known constraints, then use the discovery and interview outputs to select the next research step.
-2. Give `/pm` a backlog export and ask which items deserve the next discovery cycle. Require the output to show confidence, risk, opportunity cost, and missing evidence for every ranking.
-3. Use the PRD skill on one approved opportunity, then reject any requirement that lacks a measurable outcome, explicit non-goal, or unresolved decision owner.
-4. Turn an output-based roadmap into an outcome roadmap with `/pm`, checking that each theme has a target user outcome and a way to measure progress.
-5. Before launching a feature, ask for an experiment plan with a primary metric, guardrails, decision thresholds, and a stop or iterate rule.
-6. For an AI feature request, run the AI-fit and AI-risk skills before writing implementation requirements. Compare the AI option with a simpler non-AI alternative.
-7. Add the repository validator to a small internal fork or CI job so broken skill metadata, router targets, and unresolved placeholders fail early.
+1. Paste a stakeholder request into `product-manager` and ask whether it needs a PRD, a smaller direct decision, or a controlled release boundary.
+2. Use `product-grilling` on a medium-sized feature to force answers on target user, outcome, alternatives, risk, authority, and the decision that still needs a human.
+3. Ask `product-manager` to produce required scope, optional scope, explicit non-goals, and acceptance for the next release before the team estimates it.
+4. Use `product-roadmap` to convert validated opportunities into Now, Next, and Later outcomes, retaining confidence and evidence instead of made-up dates.
+5. Create a requirements-traceability JSON file from the included template and run the checker during delivery to find missing implementation coverage or verification evidence.
+6. Run the checker at acceptance and review only the required outcomes that remain unverified or lack the release-level human decision.
+7. After launch, compare observed results with the original hypothesis and record whether the product decision worked, not merely whether the code shipped.
 
 ## Limitations / Watch Outs
 
-- Adoption evidence is weak: GitHub shows one star, no forks, no open issues, one release, and one visible human contributor.
-- The last push was 2026-12-10, so the project is active enough to inspect but not demonstrably maintained by a broad community.
-- Installation creates symlinks in user-level Codex and Claude directories. Review the installer before running it in a work environment.
-- The procedures produce structured judgment aids, not verified customer evidence. A polished output can still encode weak assumptions or bad source data.
-- It does not connect to Jira, Linear, product analytics, customer-feedback systems, or a roadmap system of record. Copying outputs into those tools remains manual.
-- The framework set is opinionated and may create false precision if teams treat scores, gates, or evidence labels as substitutes for product judgment.
-- The repository is primarily documented through Markdown skills, so teams must maintain local context, terminology, and decision records themselves.
-- Source grounding is attribution to named methods, not independent validation that every workflow works in a specific organization.
+- The repository has zero stars, one fork, six visible commits, and no independent adoption or outcome evidence.
+- No open-source license is declared. Treat reuse, modification, and redistribution rights as unresolved until the author clarifies them.
+- The accessible GitHub page did not expose created date, last pushed date, primary language, or an open-issue count, so those fields are recorded as unavailable rather than guessed.
+- It is an agent workflow, not a Jira, Linear, roadmap, analytics, or customer-feedback system of record. You still need your real tools and source data.
+- The requirements checker can verify structure and evidence links, but it cannot decide whether the user problem matters or whether the evidence is good.
+- The four-skill boundary is sensible, but the workflow still depends on a compatible agent host, disciplined context files, and a human willing to make the consequential product decisions.
+- The latest visible release is documentation and packaging focused. That is maintenance evidence, not proof of a new product capability or benchmark result.
 
 ## Best Starting Points
 
-- [README and capability map](https://github.com/jpoindexter/product-management-skills#readme)
-- [Install script](https://github.com/jpoindexter/product-management-skills/blob/main/install.sh)
-- [Router command](https://github.com/jpoindexter/product-management-skills/blob/main/commands/pm.md)
-- [Skills directory](https://github.com/jpoindexter/product-management-skills/tree/main/skills)
-- [Product discovery skill](https://github.com/jpoindexter/product-management-skills/tree/main/skills/product-discovery)
-- [Product prioritization skill](https://github.com/jpoindexter/product-management-skills/tree/main/skills/product-prioritization)
-- [Product experiment skill](https://github.com/jpoindexter/product-management-skills/tree/main/skills/product-experiment)
-- [Validation script](https://github.com/jpoindexter/product-management-skills/blob/main/scripts/validate.py)
-- [Release history](https://github.com/jpoindexter/product-management-skills/releases)
+- [README](https://github.com/Dengk3Li/product-manager-skill/blob/main/README.md) for the operating model and installation commands
+- [Product Manager skill](https://github.com/Dengk3Li/product-manager-skill/tree/main/skills/product-manager) for decisions, scope, and prioritization
+- [Product Grilling skill](https://github.com/Dengk3Li/product-manager-skill/tree/main/skills/product-grilling) for dependency-aware product questions
+- [Product Roadmap skill](https://github.com/Dengk3Li/product-manager-skill/tree/main/skills/product-roadmap) for evidence-based roadmap work
+- [Product Requirements skill](https://github.com/Dengk3Li/product-manager-skill/tree/main/skills/product-requirements) for traceability and acceptance
+- [Requirements traceability checker](https://github.com/Dengk3Li/product-manager-skill/blob/main/skills/product-requirements/scripts/check_requirements_traceability.py) for the delivery and acceptance audit
+- [Release notes](https://github.com/Dengk3Li/product-manager-skill/releases/tag/v0.3.1) for the latest documented change
 
 ## Metadata
 
-- Scan date: 2026-12-22
-- Canonical repository URL: https://github.com/jpoindexter/product-management-skills
-- Duplicate detection uses the canonical GitHub repository URL, normalized as the unique owner/repository key across all Markdown files in the vault.
+- Scan date: 2026-12-28
+- Canonical repository URL: https://github.com/Dengk3Li/product-manager-skill
+- Duplicate detection uses the canonical GitHub repository URL, normalized by lowercase owner and repository name, across all Markdown files in the Obsidian vault.
+- Evidence note: repository facts were checked against the accessible GitHub repository page, README, release page, and repository files on 2026-12-28.
