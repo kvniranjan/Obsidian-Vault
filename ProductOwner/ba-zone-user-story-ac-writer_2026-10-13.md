@@ -38,7 +38,6 @@ It solves a narrow, repeated PO problem instead of adding another broad PM opera
 | --- | --- | --- |
 | [phucnt-bazone-vietnam/ba-zone-user-story-ac-writer](https://github.com/phucnt-bazone-vietnam/ba-zone-user-story-ac-writer) | User story and acceptance-criteria skill with INVEST, Gherkin, templates, examples, and a quality checklist | Won because it is immediately usable for refinement and QA handoff with minimal setup |
 | [phucnt-bazone-vietnam/product-discovery](https://github.com/phucnt-bazone-vietnam/product-discovery) | BA elicitation skill focused on asking why and clarifying needs | Useful upstream, but less complete for the day-to-day story and acceptance-criteria handoff |
-| [Elsevanderberg1/product-discovery-skills](https://github.com/Elsevanderberg1/product-discovery-skills) | Claude Code pipeline for ICP screening, opportunity mapping, clustering, sizing, and discovery | Strong discovery coverage, but requires transcript workflows and more setup than the selected artifact layer |
 | [phuryn/pm-skills](https://github.com/phuryn/pm-skills) | Large PM skills marketplace covering discovery, strategy, execution, launch, and growth | Broad and actively maintained, but much heavier to evaluate and already covered in the vault |
 | [aakashg/pm-planning-system](https://github.com/aakashg/pm-planning-system) | Version-controlled feature planning templates, review skill, rollout, and pilot measurement | Already covered in the vault and aimed at feature planning rather than story-level acceptance quality |
 
